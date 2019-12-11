@@ -47,19 +47,19 @@ He will be responsible about using the api. That mean he will adapt the http req
 
 ## Management Part :
 
-![management](https://githubimage.000webhostapp.com/documentation/Management/img/management.png)
+![management](https://githubimage.000webhostapp.com/headline/documentation/Management/img/management.png)
 ## Technical Part :
 
-![technical](https://githubimage.000webhostapp.com/documentation/Management/img/technical.png)
+![technical](https://githubimage.000webhostapp.com/headline/documentation/Management/img/technical.png)
 
 
 ## Gantt chart :
 
- ![gantt](https://githubimage.000webhostapp.com/documentation/Management/img/gantt.png)
+ ![gantt](https://githubimage.000webhostapp.com/headline/documentation/Management/img/gantt.png)
 
 ## WaterFall Model :
 
-![waterfall](https://githubimage.000webhostapp.com/documentation/Management/img/waterfall.png)
+![waterfall](https://githubimage.000webhostapp.com/headline/documentation/Management/img/waterfall.png)
 
 ### References 
 
@@ -69,4 +69,4 @@ https://www.oxfordreference.com/view/10.1093/oi/authority.20110803121252285
 https://pdfs.semanticscholar.org/c3ea/72f018b454b2bc9c83835d13f67ab3ef5312.pdf
 # Cost and Offer :
 
- ![cost](https://githubimage.000webhostapp.com/documentation/Management/img/bill.png)
+ ![cost](https://githubimage.000webhostapp.com/headline/documentation/Management/img/bill.png)
