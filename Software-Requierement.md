@@ -1,4 +1,4 @@
-![headline](https://githubimage.000webhostapp.com/documentation/Software/img/misc/@headline.png)
+![headline](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/@headline.png)
 
 # Introduction
 
@@ -36,7 +36,7 @@ Our goal is to allow user to have a quickly access for the info that they are lo
 
 ## 1.5 Overview
 
-![overview](https://githubimage.000webhostapp.com/documentation/Software/img/misc/overview.png)
+![overview](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/overview.png)
 
 Above is the graphical overview, with their computer, the user will be able to use our software. It will communicate with API  and Databases for login or registration, the API will communicate with the NewsPaper website, that will answer the API. The software will retrieve the infos, and will be display on it.
 
@@ -63,27 +63,27 @@ We will be able to show the good articles to the user because we will modify the
  #### Login / Registration : 
 The user will be able to log himself or to create an account. An account is required to use the software , it allow us to give licence to use the software.
 
-![UILogin](https://githubimage.000webhostapp.com/newUI/login.png)
-![registration](https://githubimage.000webhostapp.com/newUI/registration.png)
+![UILogin](https://githubimage.000webhostapp.com/headline/newUI/login.png)
+![registration](https://githubimage.000webhostapp.com/headline/newUI/registration.png)
 #### Home window: 
 The page with top headline articles from the world. It&#39;s the page which appears when the user is logged.
 
-![tophead](https://githubimage.000webhostapp.com/newUI/home.png)
+![tophead](https://githubimage.000webhostapp.com/headline/newUI/home.png)
 
 #### Preferences : 
 It&#39;s the window where he will be able to specify what are his preferences, if he fill it, next time the software will remember it and the user will be able to do quick research.
 
-![preferences](https://githubimage.000webhostapp.com/newUI/preferences.png)
+![preferences](https://githubimage.000webhostapp.com/headline/newUI/preferences.png)
 
 #### Articles : 
 It&#39;s the window where the software will display all the infos about an article (title,description,author,source,date,content…)
 
-![article](https://githubimage.000webhostapp.com/newUI/article.png)
+![article](https://githubimage.000webhostapp.com/headline/newUI/article.png)
 
 #### Search windows: 
 This is the form were the user will do his research, it will display some articles corresponding to his research.
 
-![search](https://githubimage.000webhostapp.com/newUI/search.png)
+![search](https://githubimage.000webhostapp.com/headline/newUI/search.png)
 
 ### 2.1.3 Hardware interfaces
 
@@ -119,32 +119,32 @@ The different required informations are : username (string) , email (string) , p
 When clicking on the registration button of the form, the software will send querries to the MSQL database, to retrieve if there is an account with the same username or the same email. If this is the case, it will display an error message to the user. If it's not the case a new account is created (inserted) into the database, and the user is redirected to the Login page.
 
 ##### State Case Diagram
-![State](https://githubimage.000webhostapp.com/documentation/Software/img/misc/stateDiagramLogin.png)
+![State](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/stateDiagramLogin.png)
 
 ##### Use Case Diagram
-![UseCase](https://githubimage.000webhostapp.com/documentation/Software/img/misc/UseCaseRegistration.png)
+![UseCase](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/UseCaseRegistration.png)
 
 ##### Class Diagram
-![Class](https://githubimage.000webhostapp.com/documentation/Software/img/misc/classDiagramRegistration.png)
+![Class](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/classDiagramRegistration.png)
 
 ##### User Interface
-![registration](https://githubimage.000webhostapp.com/newUI/registration.png)
+![registration](https://githubimage.000webhostapp.com/headline/newUI/registration.png)
 #### Login:
 
 This function will get two imputs (username and password) that the user will enter in the login window, when clicking on the login button, the software will check that the username and the password textbox are not empty. If it&#39;s the case it will display an error message and the user will not be log in. If they are not empty the software will connect to the Microsoft SQL Server, and send a querry to verify if there is a result in the Users table with the username and the password that have been entered by the user, if there is a result it means that the user has entered correct informations, so he will be redirect to the homepage
 
 
 ##### State Case Diagram
-![StateCaseLogin](https://githubimage.000webhostapp.com/documentation/Software/img/misc/stateDiagramRegistration.png)
+![StateCaseLogin](https://githubimage.000webhostapp.com/headline/headline/documentation/Software/img/misc/stateDiagramRegistration.png)
 
 ##### Use Case Diagram
-![UseCaseLogin](https://githubimage.000webhostapp.com/documentation/Software/img/misc/UseCaseLogin.png)
+![UseCaseLogin](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/UseCaseLogin.png)
 
 ##### Class Diagram
-![ClassLogin](https://githubimage.000webhostapp.com/documentation/Software/img/misc/classDiagramLogin.png)
+![ClassLogin](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/classDiagramLogin.png)
 
 ##### User Interface
-![UILogin](https://githubimage.000webhostapp.com/newUI/login.png)
+![UILogin](https://githubimage.000webhostapp.com/headline/newUI/login.png)
 #### Display Multiple :
 
 We want to display many article in the home windows. Some randoms article from the most famous websites. So this function will have the responsibilities to display many articles at the same time, not all the article, just a title and short description and maybe a pictures if there is one. The objective of this little introduction is to attract the user to read it. Or simply to help him to find the good article.
@@ -152,14 +152,14 @@ We want to display many article in the home windows. Some randoms article from t
 
 ##### State Case Diagram
 
-![StateCaseDisplayMultiple](https://githubimage.000webhostapp.com/documentation/Software/img/misc/stateDisplayMultiple.png)
+![StateCaseDisplayMultiple](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/stateDisplayMultiple.png)
 
 ##### Use Case Diagram
 
-![StateCaseDisplayMultiple](https://githubimage.000webhostapp.com/documentation/Software/img/misc/UseCaseDisplayMultiple.png)
+![StateCaseDisplayMultiple](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/UseCaseDisplayMultiple.png)
 ##### Class Diagram
 
-![StateCaseDisplayMultiple](https://githubimage.000webhostapp.com/documentation/Software/img/misc/classDiagramDisplayMultiple.png)
+![StateCaseDisplayMultiple](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/classDiagramDisplayMultiple.png)
 #### Search:
 
 In order to make our project successful we need to call the news API. There is two types of news API, one can display every article about something, the other is the top headline mode that send the headlines about subject. We decide to use the second mode because it’s more interesting to have the headlines from the newspaper, it’s more relevant.
@@ -175,9 +175,9 @@ In the search form, we only need 3 different textbox, each of them will correspo
 With the parameters we receive we can now use the API.
 
 ##### Use Case Diagram
-![StateCaseDisplayMultiple](https://githubimage.000webhostapp.com/documentation/Software/img/misc/UseCaseGetKeyword.png)
+![StateCaseDisplayMultiple](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/UseCaseGetKeyword.png)
 ##### Class Diagram
-![StateCaseDisplayMultiple](https://githubimage.000webhostapp.com/documentation/Software/img/misc/classDiagramGetKeyword.png)
+![StateCaseDisplayMultiple](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/classDiagramGetKeyword.png)
 #### Get Article:
 
 As explain in the part before we get the parameters as string format. This allow us to create the good url format. We can had the parameters to the url with addition of string basically. Then we can call the api with this url just like this.
@@ -198,19 +198,19 @@ So when we are on the form we can display the data in labels and textboxs from t
 
 ##### State Case Diagram
 
-![StateCaseDisplayArticles](https://githubimage.000webhostapp.com/documentation/Software/img/misc/stateDisplayArticle.png)
+![StateCaseDisplayArticles](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/stateDisplayArticle.png)
 
 ##### Use Case Diagram
 
-![StateCaseDisplayArticles](https://githubimage.000webhostapp.com/documentation/Software/img/misc/UseCaseDisplayArticle.png)
+![StateCaseDisplayArticles](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/UseCaseDisplayArticle.png)
 
 ##### Class Diagram
 
-![StateCaseDisplayArticles](https://githubimage.000webhostapp.com/documentation/Software/img/misc/classDiagramDisplayArticle.png)
+![StateCaseDisplayArticles](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/classDiagramDisplayArticle.png)
 
 ## 2.3 Usecase Diagram
 
-![Usecase Diagram](https://githubimage.000webhostapp.com/documentation/Software/img/misc/usecase-diagram.png)
+![Usecase Diagram](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/usecase-diagram.png)
 
 ## 2.4 Constraints
 
@@ -243,9 +243,9 @@ It shall at the login page check is a user is registered, if not it will propose
 To login to an account the user should enter a correct username and a correct password associate to this username.
 
 ### 3.2.1 Class Model Diagram
-![Part 1](https://githubimage.000webhostapp.com/documentation/Software/img/misc/DiagramPart1.png)
-![Part 2](https://githubimage.000webhostapp.com/documentation/Software/img/misc/DiagramPart2.png)
-![Part 3](https://githubimage.000webhostapp.com/documentation/Software/img/misc/DiagramPart3.png)
+![Part 1](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/DiagramPart1.png)
+![Part 2](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/DiagramPart2.png)
+![Part 3](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/DiagramPart3.png)
 
 ## 3.3 Performance requirements
 
@@ -267,12 +267,12 @@ We give him the possibility to change the design of the software (the background
 
 ### 3.4.1 Data Model
 
-![datamodel](https://githubimage.000webhostapp.com/documentation/Software/img/misc/BDD_png.png)
+![datamodel](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/BDD_png.png)
 
 
 From API side we have lot of infos to store , under is the result of a request, so we created 3 tables , one with the Author infos , one with the source name , and the last one with all direct data that are from the article (title,description,url,content, …)
 
-![api](https://githubimage.000webhostapp.com/documentation/Software/img/misc/jsonFileCapture.png)
+![api](https://githubimage.000webhostapp.com/headline/documentation/Software/img/misc/jsonFileCapture.png)
 
 ## 3.5 Design constraints
 
